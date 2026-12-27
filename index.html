@@ -2,131 +2,654 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<title>Tra cứu đề bài theo STT</title>
-<meta name="claude:search" content="Trang tra cứu phiếu giao bài tập lớn Kết cấu thép theo số thứ tự sinh viên từ 1 đến 90. Người dùng nhập STT hoặc kéo thanh trượt để xem nhịp L1, nhịp L2, hoạt tải và mác thép, kèm sơ đồ mặt bằng kết cấu dầm sàn. Giao diện hai cột kiểu phiếu đề bài, có bảng tổng hợp 90 STT.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Số liệu giao thực hiện Case Study 1</title>
+
+<!--
+  BẢNG ĐỀ: muốn đổi số liệu hoặc đổi lớp thì chỉ cần sửa phần này.
+
+  Mỗi dòng là một sinh viên, các cột theo đúng thứ tự:
+    STT | L1 (m) | L2 (m) | Hoạt tải (daN/m²) | Mác thép | Họ và tên (bắt buộc, vì sinh viên tra bằng họ tên)
+
+  STT trong bảng cũng là mã đề hiện trên phiếu.
+
+  Cách nhanh nhất: xếp cột như trên trong Excel, chép cả bảng rồi dán đè lên bảng cũ.
+  Giữ nguyên hai dòng <script ...> và </script> bao quanh bảng.
+  Bảng có bao nhiêu dòng thì tra được bấy nhiêu sinh viên.
+
+  Trang GitHub Pages là công khai: nếu ghi họ tên thì ai có đường link cũng xem được.
+-->
+<script type="text/plain" id="bang-de">
+(Họ tên theo danh sách lớp 010109904003 - Kết cấu thép 1. Thông số: L1 từ 1.0 đến 2.5 m, L2 từ 5.0 đến 8.5 m, hoạt tải từ 500 đến 1000 daN/m²; STT 36 lấy theo hình mẫu.)
+STT	L1	L2	H.tải	Mác	Họ và tên
+1	2.0	5.8	850	S275	Nguyễn Ngọc Hạ An
+2	2.3	6.4	650	S235	Trần Thạch Diên An
+3	1.8	7.7	950	S355	Lê Hoàng Ân
+4	1.0	5.4	550	S235	Nguyễn Hoàng Ân
+5	1.9	8.1	950	S355	Nguyễn Ngọc Thiên Ân
+6	1.4	7.3	500	S275	Đặng Châu Anh
+7	1.8	5.3	950	S235	Phạm Cao Thế Anh
+8	2.2	6.4	600	S275	Trần Văn Bắc
+9	1.0	5.6	700	S355	Nguyễn Thành Bằng
+10	1.7	7.8	650	S235	Hoàng Gia Bảo
+11	1.2	5.5	1000	S275	Lê Chí Bảo
+12	1.4	8.3	900	S355	Lưu Chí Bảo
+13	1.8	6.3	850	S275	Nguyễn Quốc Bảo
+14	1.1	5.1	800	S355	Phạm Hữu Bảo
+15	1.4	6.9	950	S235	Vương Ngọc Báu
+16	2.4	7.5	500	S275	Nguyễn Khuê Bích
+17	1.9	8.0	900	S355	Đỗ Thành Danh
+18	1.6	5.0	750	S235	Nguyễn Khánh Điền
+19	1.9	7.0	900	S275	Lê Quang Đông
+20	1.3	7.7	750	S355	Phan Văn Được
+21	1.6	8.3	900	S275	Lê Anh Duy
+22	2.0	7.1	650	S355	Lê Quốc Duy
+23	2.2	8.1	700	S235	Nguyễn Văn Duy
+24	1.7	7.6	1000	S355	Phạm Hồ Khắc Duy
+25	1.1	5.9	750	S235	Trương Thị Thu Hà
+26	2.3	7.2	600	S355	Nguyễn Gia Hân
+27	1.7	8.3	1000	S275	Trần Anh Hào
+28	1.9	6.9	800	S235	Lương Trung Hiếu
+29	2.4	5.5	500	S275	Phùng Anh Hiếu
+30	1.2	6.6	700	S355	Bùi Văn Hoàng
+31	2.4	8.0	650	S235	Nguyễn Phi Hùng
+32	1.3	6.5	500	S355	Nguyễn Vũ Quốc Hùng
+33	1.8	8.4	1000	S235	Trần Nguyễn Quốc Hưng
+34	1.0	5.1	500	S275	Đàm Đình Huy
+35	2.5	8.5	550	S355	Hà Ngọc Huy
+36	1.4	6.2	750	S275	Hồ Nhất Huy
+37	2.0	7.3	800	S235	Nguyễn Hoàng Huy
+38	1.2	5.9	650	S275	Phạm Linh Huy
+39	2.5	5.0	600	S235	Lê Hữu Khải
+40	1.7	6.8	900	S355	Phan Khải
+41	2.3	6.3	700	S235	Cai Hoàng Gia Khánh
+42	1.7	7.5	500	S355	Trần Quốc Kiên
+43	2.2	8.2	550	S235	Nguyễn Duy Linh
+44	1.3	6.8	1000	S275	Đàm Hoàng Long
+45	1.5	8.1	600	S355	Lê Thành Long
+46	1.1	6.5	900	S275	Huỳnh Đồng Vũ Luân
+47	2.0	7.6	700	S235	Trần Minh Luân
+48	1.0	5.2	750	S355	Trần Duy Luận
+49	1.8	6.2	700	S235	Hoàng Nhật Minh
+50	2.5	7.2	600	S275	Phạm Trần Phương Nam
+51	1.5	5.4	700	S355	Trần Huỳnh Nam
+52	1.0	6.0	600	S275	Nguyễn Tấn Nghĩa
+53	1.4	6.7	900	S355	Phạm An Dương Nguyên
+54	2.4	8.4	600	S275	Lê Thiện Nhân
+55	1.6	7.4	950	S235	Phạm Hiếu Nhân
+56	2.1	7.9	500	S355	Nguyễn Võ Anh Nhật
+57	1.9	8.4	550	S235	Võ Trần Minh Nhật
+58	2.4	5.8	650	S275	Nguyễn Thị Ngọc Nhi
+59	1.5	6.6	800	S235	Dương Tấn Phát
+60	1.8	8.5	600	S275	Trương Quốc Phong
+61	2.3	6.1	550	S235	Nguyễn Đắc Phú
+62	1.4	5.5	850	S355	Nguyễn Trọng Phúc
+63	1.6	7.6	750	S275	Phạm Thị Hồng Phúc
+64	1.3	5.6	900	S235	Lê Hoàng Quân
+65	2.1	6.8	650	S275	Nguyễn Hoàng Quân
+66	1.2	5.1	550	S355	Nguyễn Nhân Quý
+67	1.5	7.9	600	S275	Trình Ngọc Trúc Quyên
+68	1.1	6.0	850	S355	Nguyễn Đức Tài
+69	2.0	6.7	750	S275	Bạch Ngọc Tân
+70	1.2	5.7	800	S235	Nguyễn Hoàng Việt Thắng
+71	1.8	8.2	850	S275	Nguyễn Thu Thanh
+72	1.1	6.1	800	S355	Nguyễn Trí Thanh
+73	1.9	7.9	950	S235	Lê Minh Thiện
+74	2.5	7.4	600	S355	Lưu Nhật Thư
+75	1.5	6.1	950	S235	Lê Văn Thuận
+76	1.3	5.3	550	S355	Ngô Việt Trung
+77	2.0	7.2	850	S235	Trần Hoàng Thành Trung
+78	1.8	7.8	1000	S275	Trần Thành Trung
+79	2.5	6.9	600	S355	Lê Quang Trường
+80	1.1	5.2	550	S275	Nguyễn Công Trường
+81	1.9	5.7	500	S355	Đỗ Quốc Tuấn
+82	1.6	7.1	950	S235	Hà Anh Tuấn
+83	1.9	8.5	700	S275	Châu Hoàng Anh Vũ
+84	2.2	7.0	650	S235	Trần Duyên Như Ý
+</script>
+<!-- HẾT BẢNG ĐỀ. Tên học phần, mã số, tên phiếu, các hệ số dùng chung và yêu cầu nộp bài nằm trong phần <article> phía dưới. -->
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234f46e5'/%3E%3Cpath d='M8 7h16v4h-6v10h6v4H8v-4h6V11H8z' fill='%23fff'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#f4f5fb;--card:#fff;--ink:#1e2233;--mut:#6b7185;--line:#e3e6f0;--acc:#4338ca;--accbg:#eef0ff;--ok:#0a8f5b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12131a;--card:#1b1d29;--ink:#e8eaf3;--mut:#9aa0b6;--line:#2c3042;--acc:#a5b0ff;--accbg:#252a4a;--ok:#4fd6a0}}
-:root[data-theme="dark"]{--bg:#12131a;--card:#1b1d29;--ink:#e8eaf3;--mut:#9aa0b6;--line:#2c3042;--acc:#a5b0ff;--accbg:#252a4a;--ok:#4fd6a0}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
+/* Phông Inter, có đủ dấu tiếng Việt. Không tải được thì trang tự dùng phông của máy. */
+@font-face{
+  font-family:Inter; font-weight:100 900; font-display:swap;
+  src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@6.0.0/files/inter-vietnamese-wght-normal.woff2) format("woff2");
+  unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+1EA0-1EF9,U+20AB;
+}
+@font-face{
+  font-family:Inter; font-weight:100 900; font-display:swap;
+  src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@6.0.0/files/inter-latin-wght-normal.woff2) format("woff2");
+  unicode-range:U+0-FF,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+2002,U+2009,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2212;
+}
+
+:root{
+  color-scheme:light;
+  --nen:#f8fafc;   --giay:#fff;      --vien:#e2e8f0;
+  --chu:#0f172a;   --chu-vua:#475569; --chu-phu:#64748b;
+  --cham:#4f46e5;  --cham-dam:#4338ca; --cham-toi:#3730a3;
+  --cham-nen:#eef2ff; --cham-vien:#e0e7ff;
+  --luc:#059669;   --do:#b91c1c;
+  --chung-nen:#fffcf0; --chung-vien:#f5ecce;   /* nền và viền của các ô thông số dùng chung cả lớp */
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:1080px;margin:0 auto;padding:20px 16px;display:grid;grid-template-columns:320px 1fr;gap:20px;align-items:start}
-@media(max-width:820px){.wrap{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-h2{margin:0 0 16px;font-size:17px;color:var(--ink)}
-.lbl{color:var(--mut);font-size:13px;margin:0 0 8px}
-.row{display:flex;gap:8px;align-items:center}
-.row button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
-#num{flex:1;min-width:0;text-align:center;font-size:30px;font-weight:600;color:var(--acc);border:2px solid var(--ink);border-radius:10px;padding:6px;background:var(--card)}
-input[type=range]{width:100%;accent-color:var(--acc);margin-top:18px}
-.ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:4px}
-.hint{margin-top:18px;background:var(--accbg);border-radius:10px;padding:12px;font-size:13px;color:var(--ink)}
-.badge{float:right;background:var(--accbg);color:var(--acc);font-size:12px;font-weight:600;padding:4px 10px;border-radius:6px}
-.sch{font-size:12px;color:var(--mut);letter-spacing:.02em;text-transform:uppercase}
-h1{margin:6px 0 2px;font-size:26px;line-height:1.2}
-.sub{color:var(--mut);font-size:13px;margin:0 0 16px}
-.stt{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--accbg);border-radius:12px;padding:14px 16px;margin-bottom:18px}
-.stt b{font-size:34px;color:var(--acc);line-height:1.1;display:block}
-.stt span{font-size:13px;color:var(--mut)}
-.stt .r b{font-size:20px;color:var(--ink)}
-.sec{font-size:12px;font-weight:700;color:var(--mut);letter-spacing:.06em;margin:0 0 10px;text-transform:uppercase}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
-@media(max-width:520px){.grid{grid-template-columns:1fr}}
-.sp{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
-.sp small{display:block;color:var(--mut);font-size:12px}
-.sp .k{font-size:13px;font-weight:600}
-.sp .v{font-size:26px;font-weight:700;white-space:nowrap}
-.sp .v i{font-style:normal;font-size:13px;font-weight:500;color:var(--mut)}
-.green{color:var(--ok)}
-.tag{background:var(--accbg);color:var(--acc);font-weight:700;padding:5px 12px;border-radius:6px;font-size:15px}
-.plan{overflow-x:auto;border:1px solid var(--line);border-radius:12px;padding:8px}
-.plan svg{min-width:480px;width:100%;height:auto;display:block}
-.m{stroke:var(--ink);stroke-width:1.6}.d{stroke:var(--mut);stroke-dasharray:9 4;stroke-width:1}.n{stroke:var(--ink);stroke-width:1;fill:none}
-.t{fill:var(--ink);font:10px Inter,sans-serif}.tb{fill:var(--ink);font:700 12px Inter,sans-serif}
-.der{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--mut)}
-.der b{color:var(--ink)}
-details{margin-top:20px}
-summary{cursor:pointer;font-weight:600;font-size:14px}
-.tb-wrap{max-height:340px;overflow:auto;margin-top:10px;border:1px solid var(--line);border-radius:10px}
-table{border-collapse:collapse;width:100%;font-size:13px}
-th,td{padding:6px 10px;text-align:center;border-bottom:1px solid var(--line)}
-th{position:sticky;top:0;background:var(--accbg);color:var(--ink)}
-tr[data-n]{cursor:pointer}tr.on td{background:var(--accbg);font-weight:700}
-@media print{body{background:#fff}.wrap{display:block;padding:0}.left,details{display:none}.card{border:0;padding:0}:root{--ink:#000;--mut:#444;--card:#fff;--accbg:#f0f0f8}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0; background:var(--nen); color:var(--chu);
+  font:400 14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+h1,h2,p,dl,dt,dd{margin:0}
+button,input{font:inherit;color:inherit}
+svg{flex:none;display:block}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--chu);outline-offset:2px}
+
+.trang{
+  max-width:1080px; margin:0 auto; padding:clamp(16px,6vh,56px) 16px 32px;
+  display:grid; grid-template-columns:minmax(0,1fr) 600px; gap:24px;
+}
+.the{background:var(--giay);border:1px solid var(--vien);border-radius:12px;box-shadow:0 1px 2px rgba(15,23,42,.05)}
+
+/* ---------- Khung tra cứu ---------- */
+.tra-cuu{display:flex;flex-direction:column;padding:24px}
+.tra-cuu h2{
+  display:flex; align-items:center; gap:10px; padding-bottom:20px; margin-bottom:22px;
+  border-bottom:1px solid var(--vien); font-size:19px; line-height:1.4; font-weight:650;
+}
+.tra-cuu h2 svg{color:var(--cham)}
+.tra-cuu label{display:block;margin-bottom:10px;font-weight:500;color:#334155}
+
+.tim-ten{position:relative;scroll-margin-top:12px}
+#o-ten{
+  display:block; width:100%; height:54px; padding:0 16px;
+  border:1px solid #cbd5e1; border-radius:10px; background:#fff; font-size:18px; font-weight:600; color:var(--cham-dam);
+}
+#o-ten::placeholder{color:var(--chu-phu);font-size:16px;font-weight:400;opacity:1}
+#o-ten::selection{background:var(--cham-vien)}
+#o-ten:focus{outline:2px solid var(--chu);outline-offset:-1px}
+#o-ten[aria-invalid=true]{border-color:var(--do)}
+#o-ten[aria-invalid=true]:focus{outline-color:var(--do)}
+.nhac-ten{min-height:28px;padding:6px 0 2px;font-size:13px;line-height:20px;color:var(--chu-phu)}
+#o-ten[aria-invalid=true]+.nhac-ten{color:var(--do)}
+.goi-y{
+  position:absolute; z-index:5; top:100%; left:0; right:0; max-height:243px; overflow-y:auto; overscroll-behavior:contain;
+  margin:0; padding:5px; list-style:none; border:1px solid #cbd5e1; border-radius:10px; background:#fff;
+  box-shadow:0 14px 30px -10px rgba(15,23,42,.35);
+}
+.goi-y li{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:42px;padding:6px 10px;border-radius:6px;font-weight:500;cursor:pointer}
+.goi-y li span{flex:none;font-size:13px;font-weight:400;color:var(--chu-phu)}
+.goi-y li[aria-selected=true]{background:var(--cham-nen);color:var(--cham-toi)}
+@media (hover:hover){.goi-y li:hover{background:var(--cham-nen)}}
+
+.khung-in{padding-top:14px}
+.huong-dan{
+  display:flex; gap:10px; padding:18px 16px;
+  border:1px solid var(--cham-vien); border-radius:10px; background:var(--cham-nen);
+  font-size:13px; line-height:1.5; color:var(--cham-toi);
+}
+.huong-dan svg{margin-top:2px;color:var(--cham)}
+.nut-in{
+  display:flex; align-items:center; justify-content:center; gap:9px; width:100%; min-height:48px; margin-top:16px;
+  border:0; border-radius:10px; background:var(--cham); color:#fff; font-weight:600; cursor:pointer;
+}
+@media (hover:hover){.nut-in:hover:enabled{background:var(--cham-dam)}}
+.nut-in:active{background:var(--cham-toi)}
+.nut-in:disabled{background:#cbd5e1;color:#475569;cursor:default}
+.meo-in{margin-top:10px;font-size:13px;color:var(--chu-vua)}
+
+/* ---------- Phiếu đề bài: mọi kích thước tính theo em để khi in phóng to đều ---------- */
+.phieu{padding:32px;font-size:13px;scroll-margin-top:22px}
+.dau-phieu{padding-bottom:1.25em;margin-bottom:1.55em;border-bottom:2px solid #1e293b}
+.dong-dau{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:.8em}
+.hoc-phan{padding-top:.2em;font-size:1.25em;line-height:1.4;font-weight:600;letter-spacing:.05em;color:var(--chu-phu)}
+.ma-lop{font-size:.85em;line-height:1.5;font-weight:500;letter-spacing:.03em;color:var(--chu-phu)}
+.huy-hieu{
+  flex:none; display:inline-flex; align-items:center; gap:6px; margin:-10px -12px 0 0; padding:5px 12px;
+  border:1px solid var(--cham-vien); border-radius:999px; background:var(--cham-nen);
+  font-size:12.5px; font-weight:600; color:var(--cham-dam); white-space:nowrap;
+}
+.phieu h1{font-size:2.05em;line-height:1.3;font-weight:700;letter-spacing:-.015em}
+.phieu h1 span{display:inline-block}
+.phu-de{margin-top:.35em;color:var(--chu-phu)}
+
+.hop-stt{
+  display:grid; grid-template-columns:1fr 1fr; gap:1em; padding:1.25em 1.35em; margin-bottom:1.85em;
+  border:1px solid var(--vien); border-radius:12px; background:var(--nen);
+}
+.nhan{color:var(--chu-phu)}
+.stt{display:block;font-size:2.4em;line-height:1.2;font-weight:700;color:var(--cham)}
+.ten{display:block;margin-top:.1em;font-size:1.46em;line-height:1.4;font-weight:600;overflow-wrap:anywhere}
+
+.ten.cho{margin-top:.55em;font-size:1em;font-weight:400;color:var(--chu-phu)}
+
+.phieu h2{margin-bottom:.95em;font-size:1em;font-weight:700;letter-spacing:.04em;color:var(--chu-vua)}
+.thong-so{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.thong-so>div{
+  display:flex; align-items:center; justify-content:space-between; gap:.5em; min-height:5.6em; padding:1em 1.1em;
+  border:1px solid var(--vien); border-radius:12px; background:var(--nen);
+}
+.thong-so dt{font-weight:600;line-height:1.5;color:var(--chu-vua)}
+.thong-so dt small{display:block;font-size:.97em;font-weight:400;color:var(--chu-phu)}
+.thong-so dd{white-space:nowrap}
+.gia-tri{font-size:1.62em;font-weight:700}
+.don-vi{margin-left:.15em;font-weight:500;color:var(--chu-phu)}
+.tai{color:var(--luc)}
+.thong-so .chung{border-color:var(--chung-vien);background:var(--chung-nen)}
+.chung dt small,.chung .hai-so span{color:var(--chu-vua)}
+.thong-so .rong{grid-column:1/-1}
+.hai-so{display:flex;gap:1.35em;text-align:center}
+.hai-so span{font-size:.88em;line-height:1.35;font-weight:500;color:var(--chu-phu)}
+.hai-so b{display:block;font-size:1.7em;line-height:1.25;font-weight:700;color:var(--chu)}
+.mac{padding:.35em .9em;border-radius:6px;background:var(--cham-vien);font-size:1.1em;font-weight:700;color:var(--cham-toi)}
+
+/* Mặt bằng: nét liền là dầm chính, nét đứt là dầm phụ, chấm gạch là trục. Mặt cắt: dầm phụ tô cùng màu */
+.thong-so+h2,.hinh+h2,.trang-2{margin-top:2em}
+.hinh{display:block;width:100%;height:auto;font-family:inherit}
+.hinh path{fill:none}
+.mb-truc{stroke:#94a3b8;stroke-width:.8;stroke-dasharray:16 3 3 3}
+.mb-kt{stroke:#64748b;stroke-width:.8}
+.mb-phu{stroke:var(--cham);stroke-width:1.5;stroke-dasharray:7 3.5}
+.mb-chinh{stroke:var(--chu);stroke-width:2}
+.hinh .mb-cot{fill:var(--chu)}
+.hinh .mb-mui{fill:var(--chu-vua)}
+.mb-bong{fill:#fff;stroke:var(--chu-vua);stroke-width:1}
+.hinh text{text-anchor:middle;font-size:14px;font-weight:600;fill:var(--chu-vua)}
+.hinh .mb-l{font-size:15px;font-weight:700;fill:var(--cham-dam)}
+.hinh .mb-t{fill:var(--chu)}
+.hinh .mc-san{fill:#fff;stroke:var(--chu);stroke-width:1}
+.mc-gach{stroke:var(--chu);stroke-width:.8}
+.hinh .mc-dam{fill:var(--cham)}
+.kt-tuong{stroke:var(--chu);stroke-width:1.8;stroke-linecap:square}
+.kt-cua{stroke:var(--chu-vua);stroke-width:.8}
+.hinh .kt-t{font-weight:600;letter-spacing:-.01em;fill:var(--chu);stroke:#fff;stroke-width:1.7px;stroke-linejoin:round;paint-order:stroke}
+.kt-ngat{stroke:none}
+.hinh .kt-ngat{fill:#fff}
+.mc-nga{stroke:var(--chu);stroke-width:1.6;stroke-linecap:round}
+.yeu-cau{margin:0;padding-left:1.2em;font-size:1.08em;line-height:1.55}
+.yeu-cau li+li{margin-top:.35em}
+.yeu-cau li::marker{color:var(--cham)}
+.yeu-cau strong{font-weight:700}
+.lien{white-space:nowrap}
+.yeu-cau a{font-weight:500;color:var(--cham-dam);text-underline-offset:2px}
+
+.bao-bang{margin:0;padding:12px 16px;background:#fef2f2;border-bottom:1px solid #fecaca;color:#991b1b;text-align:center}
+
+/* Hai cột: khung tra cứu đứng yên khi cuộn xem mặt bằng */
+@media screen and (min-width:1000px){
+  .tra-cuu{align-self:start}
+}
+@media (min-width:1000px) and (max-width:1060px){
+  #o-ten::placeholder{font-size:12.8px}
+}
+@media screen and (min-width:1000px) and (min-height:640px){
+  .tra-cuu{position:sticky;top:16px}
+}
+
+/* ---------- Máy tính bảng, điện thoại ---------- */
+@media (max-width:999px){
+  .trang{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:16px;max-width:640px}
+  .tra-cuu{display:contents}                         /* tách khung: ô nhập tên, phiếu, rồi tới nút in */
+  .khung-nhap{padding:20px 24px;border:1px solid var(--vien);border-radius:12px;background:var(--giay)}
+  .phieu{order:1}
+  .khung-in{order:2;margin:0;padding:0}
+}
+@media (max-width:560px){
+  .trang{gap:28px 0}
+  .khung-nhap{padding:18px 20px 8px}
+  #o-ten{padding:0 12px}
+  #o-ten::placeholder{font-size:clamp(10.5px,5.68vw - 7.6px,16px)}   /* vừa đủ để câu gợi ý không bị cắt */
+  .tra-cuu h2{gap:8px;padding-bottom:14px;margin-bottom:16px;font-size:clamp(16px,5vw,19px)}
+  .phieu{position:relative;padding:26px 20px 20px;font-size:14px}
+  .huy-hieu{position:absolute;top:-15px;right:16px;margin:0}
+  .hoc-phan{padding-top:0;font-size:15.5px}
+  .phieu h1{font-size:clamp(19px,5.6vw,26px)}
+  .hop-stt{grid-template-columns:minmax(5.6em,auto) 1fr;gap:12px;margin-bottom:1.5em;padding:1em}
+  .nhan{font-size:13px}
+  .ten{font-size:1.25em}
+  .thong-so{grid-template-columns:minmax(0,1fr);gap:8px}
+  .thong-so>div{min-height:0;padding:.7em 1.15em}
+  .thong-so .rong{grid-column:auto}
+  .khung-in{margin-top:-12px}
+  .hinh{width:calc(100% + 20px);margin:0 -10px}
+  .hinh text{font-size:17px}
+  .hinh .mb-l{font-size:18px}
+  .hinh .mb-t{font-size:15px}
+}
+/* ---------- Bản in A4: chỉ in phiếu, bỏ khung tra cứu ---------- */
+@page{size:A4 portrait;margin:0}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff}
+  .tra-cuu,.khung-nhap,.khung-in,.huy-hieu,.bao-bang{display:none!important}
+  .trang{display:block;max-width:none;padding:0}
+  .phieu{padding:11mm 17mm 4mm;font-size:11.5pt;border:0;border-radius:0;box-shadow:none}
+  .dong-dau{display:block}
+  .hoc-phan{font-size:1.25em}
+  .phieu h1{font-size:2.05em}
+  .thong-so{grid-template-columns:1fr 1fr;gap:3mm}
+  .thong-so>div{min-height:0;padding:.45em 1.1em}
+  .thong-so dt{line-height:1.35}
+  .hop-stt{grid-template-columns:1fr 1fr;gap:1em;margin-bottom:1.3em;padding:.6em 1.35em}
+  .nhan{font-size:1em}
+  .thong-so+h2,.hinh+h2{margin-top:1.3em}
+  .phieu h2{margin-bottom:.7em}
+  .yeu-cau{font-size:1em;line-height:1.4}
+  .yeu-cau li+li{margin-top:.2em}
+  .yeu-cau a{color:inherit;text-decoration:none}
+  .hinh{margin:0 auto;break-inside:avoid}
+  .mat-bang{width:auto;height:99mm;max-width:100%}
+  .mat-cat,.kien-truc{width:100%}
+  .thong-so .rong{grid-column:1/-1}
+  .trang-2{margin:0;padding-top:11mm;page-break-before:always;break-before:page}
+  .hinh text{font-size:13.5px}
+  .hinh .mb-l{font-size:14.5px}
+  .hinh .mb-t{font-size:13.5px}
+  .ten{font-size:1.46em}
+}
 </style>
 </head>
+
 <body>
-<div class="wrap">
-<aside class="card left">
-<h2>🔍 Tra cứu theo STT sinh viên</h2>
-<p class="lbl">Chọn số thứ tự (STT 1 – 90):</p>
-<div class="row"><button id="pv" aria-label="Giảm">‹</button><input id="num" type="number" min="1" max="90" value="1" inputmode="numeric"><button id="nx" aria-label="Tăng">›</button></div>
-<input id="rg" type="range" min="1" max="90" value="1">
-<div class="ticks"><span>STT: 1</span><span>STT: 45</span><span>STT: 90</span></div>
-<div class="hint">Gõ số STT, dùng nút tăng/giảm hoặc kéo thanh trượt để xem đề bài. Để lưu phiếu của mình, dùng Export → PDF của trang này.</div>
-</aside>
-<main class="card">
-<span class="badge">Đề bài cá nhân</span>
-<div class="sch">Trường Đại học Giao thông vận tải TP.HCM</div>
-<h1>PHIẾU GIAO BÀI TẬP LỚN KẾT CẤU THÉP</h1>
-<p class="sub">Đề bài thiết kế dầm thép định hình / tổ hợp</p>
-<div class="stt"><div><span>Số thứ tự đề (STT):</span><b id="sn">1</b></div><div class="r"><span>Sinh viên thực hiện:</span><b id="sv">Sinh viên STT 1</b></div></div>
-<p class="sec">Thông số kỹ thuật đã cho:</p>
-<div class="grid">
-<div class="sp"><div><span class="k">Chiều dài L1</span><small>Bước dầm phụ</small></div><div class="v" id="l1"></div></div>
-<div class="sp"><div><span class="k">Chiều dài L2</span><small>Nhịp dầm (bước cột)</small></div><div class="v" id="l2"></div></div>
-<div class="sp"><div><span class="k">Hoạt tải tác dụng</span><small>Tải trọng phân bố</small></div><div class="v green" id="q"></div></div>
-<div class="sp"><div><span class="k">Mác thép sử dụng</span><small>Tiêu chuẩn vật liệu</small></div><div class="tag" id="st"></div></div>
-</div>
-<p class="sec">Mặt bằng kết cấu dầm sàn</p>
-<div class="plan"><svg id="svg" viewBox="0 0 570 360" role="img" aria-label="Mặt bằng kết cấu dầm sàn"></svg></div>
-<div class="der" id="der"></div>
-<details><summary>Bảng tổng hợp 90 STT (bấm dòng để mở phiếu)</summary>
-<div class="tb-wrap"><table><thead><tr><th>STT</th><th>L1 (m)</th><th>L2 (m)</th><th>Hoạt tải (daN/m²)</th><th>Mác thép</th></tr></thead><tbody id="tb"></tbody></table></div></details>
+<p id="bao-bang" class="bao-bang" role="alert" hidden></p>
+
+<main class="trang">
+
+  <section class="the tra-cuu" aria-labelledby="td-tra-cuu">
+    <div class="khung-nhap">
+    <h2 id="td-tra-cuu">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="8.4" cy="8.4" r="6"/><path d="m13 13 4.8 4.8"/></svg>
+      Tra Cứu Theo Họ Tên
+    </h2>
+
+    <div class="tim-ten" id="tim-ten">
+      <label for="o-ten">Nhập họ và tên:</label>
+      <input id="o-ten" type="text" placeholder="Có thể gõ có dấu hoặc không có dấu" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="goi-y" aria-describedby="nhac-ten">
+      <p class="nhac-ten" id="nhac-ten" role="status"></p>
+      <ul class="goi-y" id="goi-y" role="listbox" aria-label="Sinh viên có tên khớp" hidden></ul>
+    </div>
+    </div>
+
+    <div class="khung-in">
+    <div class="huong-dan">
+      <svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true"><circle cx="8.5" cy="8.5" r="8.5" fill="currentColor"/><path d="M8.5 7.6v4.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="8.5" cy="4.7" r="1.2" fill="#fff"/></svg>
+      <p>Nhập họ và tên để xem thông số đề bài. Bấm <b>In Phiếu Đề Bài</b> để in ra bản cá nhân.</p>
+    </div>
+
+    <button type="button" class="nut-in" id="in">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M5 6.5V2h8v4.5M5 13H2.5V6.5h13V13H13"/><path d="M5 10.5h8V16H5z"/></svg>
+      In Phiếu Đề Bài
+    </button>
+    <p class="meo-in" id="meo-in" role="status" hidden>Nếu hộp thoại in không mở, hãy mở trang này bằng Chrome hoặc Safari rồi bấm lại.</p>
+    </div>
+  </section>
+
+  <article class="the phieu">
+    <header class="dau-phieu">
+      <div class="dong-dau">
+        <div>
+          <p class="hoc-phan">KẾT CẤU THÉP 1</p>
+          <p class="ma-lop">010109904003</p>
+        </div>
+        <span class="huy-hieu"><svg width="10" height="13" viewBox="0 0 10 13" fill="currentColor" aria-hidden="true"><path d="M1.2 0h7.6C9.5 0 10 .5 10 1.2V13L5 9.7 0 13V1.2C0 .5.5 0 1.2 0z"/></svg>Đề Bài Cá Nhân</span>
+      </div>
+      <h1><span>Số liệu giao thực hiện</span> <span>Case Study 1</span></h1>
+      <p class="phu-de">Yêu cầu Sinh viên kiểm tra kỹ thông tin và dữ liệu để thực hiện đúng yêu cầu</p>
+    </header>
+
+    <div class="hop-stt" role="status">
+      <div><span class="nhan">Mã đề:</span><strong class="stt" id="stt"></strong></div>
+      <div><span class="nhan">Sinh viên thực hiện:</span><strong class="ten" id="ten"></strong></div>
+    </div>
+
+    <h2>THÔNG SỐ KỸ THUẬT ĐÃ CHO:</h2>
+    <dl class="thong-so">
+      <div><dt>Chiều dài L1<small>Bước dầm phụ</small></dt><dd><span class="gia-tri" id="l1"></span> <span class="don-vi">m</span></dd></div>
+      <div><dt>Chiều dài L2<small>Nhịp dầm phụ</small></dt><dd><span class="gia-tri" id="l2"></span> <span class="don-vi">m</span></dd></div>
+      <div><dt>Hoạt tải tác dụng<small>Tải trọng phân bố</small></dt><dd><span class="gia-tri tai" id="tai"></span> <span class="don-vi">daN/m²</span></dd></div>
+      <div><dt>Mác thép sử dụng<small>Tiêu chuẩn vật liệu</small></dt><dd><span class="mac" id="mac"></span></dd></div>
+      <div class="chung rong"><dt>Hệ số cấp hậu quả công trình<small>Thuộc cấp C2</small></dt><dd><span class="gia-tri">1</span></dd></div>
+      <div class="chung"><dt>Hệ số độ tin cậy<small>của tĩnh tải</small></dt><dd class="hai-so"><span>TTGH1<b>1.05</b></span><span>TTGH2<b>1</b></span></dd></div>
+      <div class="chung"><dt>Hệ số độ tin cậy<small>của hoạt tải</small></dt><dd class="hai-so"><span>TTGH1<b>1.3</b></span><span>TTGH2<b>1</b></span></dd></div>
+    </dl>
+
+    <h2>MẶT BẰNG KẾT CẤU DẦM SÀN:</h2>
+    <svg class="hinh mat-bang" viewBox="8 0 663 493" role="img" aria-label="Mặt bằng kết cấu dầm sàn: các trục 1 đến 8 cách nhau L2, tổng 7L2; các trục A đến F cách nhau 3L1, tổng 15L1; dầm phụ cách nhau L1.">
+      <path class="mb-truc" d="M24 16H641M24 91H641M24 166H641M24 241H641M24 316H641M24 391H641M44 4V463M119 4V463M194 4V463M269 4V463M344 4V463M419 4V463M494 4V463M569 4V463"/>
+      <path class="mb-kt" d="M24 41H44M24 66H44M24 116H44M24 141H44M24 191H44M24 216H44M24 266H44M24 291H44M24 341H44M24 366H44M29 16V391M607 16V391M631 16V391M44 429H569M44 453H569M28 475h4M56 475h4M44 487v4M103 475h4M131 475h4M119 487v4M178 475h4M206 475h4M194 487v4M253 475h4M281 475h4M269 487v4M328 475h4M356 475h4M344 487v4M403 475h4M431 475h4M419 487v4M478 475h4M506 475h4M494 487v4M553 475h4M581 475h4M569 487v4M653 0v4M653 28v4M665 16h4M653 75v4M653 103v4M665 91h4M653 150v4M653 178v4M665 166h4M653 225v4M653 253v4M665 241h4M653 300v4M653 328v4M665 316h4M653 375v4M653 403v4M665 391h4"/>
+      <path class="mb-mui" d="M29 16l-1.8 5.5h3.6zM29 41l-1.8 -5.5h3.6zM29 41l-1.8 5.5h3.6zM29 66l-1.8 -5.5h3.6zM29 66l-1.8 5.5h3.6zM29 91l-1.8 -5.5h3.6zM29 91l-1.8 5.5h3.6zM29 116l-1.8 -5.5h3.6zM29 116l-1.8 5.5h3.6zM29 141l-1.8 -5.5h3.6zM29 141l-1.8 5.5h3.6zM29 166l-1.8 -5.5h3.6zM29 166l-1.8 5.5h3.6zM29 191l-1.8 -5.5h3.6zM29 191l-1.8 5.5h3.6zM29 216l-1.8 -5.5h3.6zM29 216l-1.8 5.5h3.6zM29 241l-1.8 -5.5h3.6zM29 241l-1.8 5.5h3.6zM29 266l-1.8 -5.5h3.6zM29 266l-1.8 5.5h3.6zM29 291l-1.8 -5.5h3.6zM29 291l-1.8 5.5h3.6zM29 316l-1.8 -5.5h3.6zM29 316l-1.8 5.5h3.6zM29 341l-1.8 -5.5h3.6zM29 341l-1.8 5.5h3.6zM29 366l-1.8 -5.5h3.6zM29 366l-1.8 5.5h3.6zM29 391l-1.8 -5.5h3.6zM607 16l-1.8 5.5h3.6zM607 91l-1.8 -5.5h3.6zM607 91l-1.8 5.5h3.6zM607 166l-1.8 -5.5h3.6zM607 166l-1.8 5.5h3.6zM607 241l-1.8 -5.5h3.6zM607 241l-1.8 5.5h3.6zM607 316l-1.8 -5.5h3.6zM607 316l-1.8 5.5h3.6zM607 391l-1.8 -5.5h3.6zM631 16l-1.8 5.5h3.6zM631 391l-1.8 -5.5h3.6zM44 429l5.5 -1.8v3.6zM119 429l-5.5 -1.8v3.6zM119 429l5.5 -1.8v3.6zM194 429l-5.5 -1.8v3.6zM194 429l5.5 -1.8v3.6zM269 429l-5.5 -1.8v3.6zM269 429l5.5 -1.8v3.6zM344 429l-5.5 -1.8v3.6zM344 429l5.5 -1.8v3.6zM419 429l-5.5 -1.8v3.6zM419 429l5.5 -1.8v3.6zM494 429l-5.5 -1.8v3.6zM494 429l5.5 -1.8v3.6zM569 429l-5.5 -1.8v3.6zM44 453l5.5 -1.8v3.6zM569 453l-5.5 -1.8v3.6z"/>
+      <path class="mb-phu" d="M48 16H565M48 41H565M48 66H565M48 91H565M48 116H565M48 141H565M48 166H565M48 191H565M48 216H565M48 241H565M48 266H565M48 291H565M48 316H565M48 341H565M48 366H565M48 391H565"/>
+      <path class="mb-chinh" d="M48 16V391M119 16V391M194 16V391M269 16V391M344 16V391M419 16V391M494 16V391M565 16V391"/>
+      <path class="mb-cot" d="M44 16h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM44 87h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM44 162h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM44 237h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM44 312h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM44 383h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM115 16h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM115 87h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM115 162h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM115 237h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM115 312h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM115 383h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM190 16h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM190 87h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM190 162h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM190 237h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM190 312h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM190 383h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM265 16h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM265 87h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM265 162h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM265 237h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM265 312h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM265 383h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM340 16h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM340 87h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM340 162h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM340 237h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM340 312h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM340 383h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM415 16h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM415 87h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM415 162h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM415 237h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM415 312h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM415 383h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM490 16h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM490 87h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM490 162h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM490 237h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM490 312h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM490 383h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM561 16h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM561 87h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM561 162h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM561 237h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM561 312h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2zM561 383h8v2h-3.2v4h3.2v2h-8v-2h3.2v-4h-3.2z"/>
+      <g class="mb-bong"><circle cx="44" cy="475" r="12"/><circle cx="119" cy="475" r="12"/><circle cx="194" cy="475" r="12"/><circle cx="269" cy="475" r="12"/><circle cx="344" cy="475" r="12"/><circle cx="419" cy="475" r="12"/><circle cx="494" cy="475" r="12"/><circle cx="569" cy="475" r="12"/><circle cx="653" cy="16" r="12"/><circle cx="653" cy="91" r="12"/><circle cx="653" cy="166" r="12"/><circle cx="653" cy="241" r="12"/><circle cx="653" cy="316" r="12"/><circle cx="653" cy="391" r="12"/></g>
+      <text class="mb-l" transform="translate(19 28.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 53.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 78.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 103.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 128.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 153.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 178.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 203.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 228.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 253.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 278.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 303.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 328.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 353.5) rotate(-90)" dy=".35em">L1</text><text class="mb-l" transform="translate(19 378.5) rotate(-90)" dy=".35em">L1</text><text transform="translate(597 53.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(597 128.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(597 203.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(597 278.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(597 353.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(621 203.5) rotate(-90)" dy=".35em">15L1</text><text class="mb-l" transform="translate(81.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(156.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(231.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(306.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(381.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(456.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(531.5 419)" dy=".35em">L2</text><text transform="translate(306.5 443)" dy=".35em">7L2</text>
+      <text class="mb-t" transform="translate(44 475)" dy=".35em">1</text><text class="mb-t" transform="translate(119 475)" dy=".35em">2</text><text class="mb-t" transform="translate(194 475)" dy=".35em">3</text><text class="mb-t" transform="translate(269 475)" dy=".35em">4</text><text class="mb-t" transform="translate(344 475)" dy=".35em">5</text><text class="mb-t" transform="translate(419 475)" dy=".35em">6</text><text class="mb-t" transform="translate(494 475)" dy=".35em">7</text><text class="mb-t" transform="translate(569 475)" dy=".35em">8</text><text class="mb-t" transform="translate(653 16)" dy=".35em">F</text><text class="mb-t" transform="translate(653 91)" dy=".35em">E</text><text class="mb-t" transform="translate(653 166)" dy=".35em">D</text><text class="mb-t" transform="translate(653 241)" dy=".35em">C</text><text class="mb-t" transform="translate(653 316)" dy=".35em">B</text><text class="mb-t" transform="translate(653 391)" dy=".35em">A</text>
+    </svg>
+
+    <section class="trang-2">
+    <h2>MẶT CẮT SÀN THÉP:</h2>
+    <svg class="hinh mat-cat" viewBox="0 0 663 154" role="img" aria-label="Mặt cắt sàn thép: bản sàn thép đặt trên các dầm phụ chữ I cách nhau L1, dầm đầu tiên nằm sát trục.">
+      <path class="mb-truc" d="M18 25V152"/>
+      <path class="mb-kt" d="M2 17h8M26 17h8M18 1v8M224 110V145M430 110V145M636 110V145M18 140H636"/>
+      <path class="mb-mui" d="M18 140l5.5 -1.8v3.6zM224 140l-5.5 -1.8v3.6zM224 140l5.5 -1.8v3.6zM430 140l-5.5 -1.8v3.6zM430 140l5.5 -1.8v3.6zM636 140l-5.5 -1.8v3.6z"/>
+      <path class="mc-san" d="M18 52H660V58H18z"/>
+      <path class="mc-gach" d="M19 52l6 6M24 52l6 6M29 52l6 6M34 52l6 6M39 52l6 6M44 52l6 6M49 52l6 6M54 52l6 6M59 52l6 6M64 52l6 6M69 52l6 6M74 52l6 6M79 52l6 6M84 52l6 6M89 52l6 6M94 52l6 6M99 52l6 6M104 52l6 6M109 52l6 6M114 52l6 6M119 52l6 6M124 52l6 6M129 52l6 6M134 52l6 6M139 52l6 6M144 52l6 6M149 52l6 6M154 52l6 6M159 52l6 6M164 52l6 6M169 52l6 6M174 52l6 6M179 52l6 6M184 52l6 6M189 52l6 6M194 52l6 6M199 52l6 6M204 52l6 6M209 52l6 6M214 52l6 6M219 52l6 6M224 52l6 6M229 52l6 6M234 52l6 6M239 52l6 6M244 52l6 6M249 52l6 6M254 52l6 6M259 52l6 6M264 52l6 6M269 52l6 6M274 52l6 6M279 52l6 6M284 52l6 6M289 52l6 6M294 52l6 6M299 52l6 6M304 52l6 6M309 52l6 6M314 52l6 6M319 52l6 6M324 52l6 6M329 52l6 6M334 52l6 6M339 52l6 6M344 52l6 6M349 52l6 6M354 52l6 6M359 52l6 6M364 52l6 6M369 52l6 6M374 52l6 6M379 52l6 6M384 52l6 6M389 52l6 6M394 52l6 6M399 52l6 6M404 52l6 6M409 52l6 6M414 52l6 6M419 52l6 6M424 52l6 6M429 52l6 6M434 52l6 6M439 52l6 6M444 52l6 6M449 52l6 6M454 52l6 6M459 52l6 6M464 52l6 6M469 52l6 6M474 52l6 6M479 52l6 6M484 52l6 6M489 52l6 6M494 52l6 6M499 52l6 6M504 52l6 6M509 52l6 6M514 52l6 6M519 52l6 6M524 52l6 6M529 52l6 6M534 52l6 6M539 52l6 6M544 52l6 6M549 52l6 6M554 52l6 6M559 52l6 6M564 52l6 6M569 52l6 6M574 52l6 6M579 52l6 6M584 52l6 6M589 52l6 6M594 52l6 6M599 52l6 6M604 52l6 6M609 52l6 6M614 52l6 6M619 52l6 6M624 52l6 6M629 52l6 6M634 52l6 6M639 52l6 6M644 52l6 6M649 52l6 6"/>
+      <path class="mc-dam" d="M18 58h27v3h-12.3v47h12.3v3h-27v-3h12.3v-47h-12.3zM212 58h24v3h-10.8v40h10.8v3h-24v-3h10.8v-40h-10.8zM418 58h24v3h-10.8v40h10.8v3h-24v-3h10.8v-40h-10.8zM624 58h24v3h-10.8v40h10.8v3h-24v-3h10.8v-40h-10.8z"/>
+      <g class="mb-bong"><circle cx="18" cy="17" r="12"/><circle cx="18" cy="17" r="9.6"/></g>
+      <path class="mc-nga" d="M13 18.4c1.6 -4 3.8 -3.2 5 -1.4s3.4 2.6 5 -1.4"/>
+      <text class="mb-l" transform="translate(121 130)" dy=".35em">L1</text><text class="mb-l" transform="translate(327 130)" dy=".35em">L1</text><text class="mb-l" transform="translate(533 130)" dy=".35em">L1</text>
+    </svg>
+
+    <h2>MẶT BẰNG KIẾN TRÚC:</h2>
+    <svg class="hinh kien-truc" viewBox="8 0 663 493" role="img" aria-label="Mặt bằng kiến trúc trên lưới trục 1 đến 8 cách nhau L2 và A đến F cách nhau 3L1.">
+      <path class="mb-truc" d="M24 16H641M24 91H641M24 166H641M24 241H641M24 316H641M24 391H641M44 4V463M119 4V463M194 4V463M269 4V463M344 4V463M419 4V463M494 4V463M569 4V463"/>
+      <path class="kt-ngat" d="M193.1 61.2H230.4V79.5H193.1zM314.4 41.3H368.3V61.2H314.4zM100.2 99.3H226.7V111.1H100.2zM460.1 105.6H516.5V128.1H460.1zM119.1 296.3H228.6V308.1H119.1zM453.5 218.8H494.7V234.5H453.5zM453.5 259.8H494.7V275.5H453.5zM193.1 327.4H230.4V345.8H193.1zM314.4 347.4H368.3V367.3H314.4zM342.2 148H360.7V155.6H342.2zM342.2 252.1H360.7V259.8H342.2z"/>
+      <path class="mb-kt" d="M607 16V391M631 16V391M44 429H569M44 453H569M28 475h4M56 475h4M44 487v4M103 475h4M131 475h4M119 487v4M178 475h4M206 475h4M194 487v4M253 475h4M281 475h4M269 487v4M328 475h4M356 475h4M344 487v4M403 475h4M431 475h4M419 487v4M478 475h4M506 475h4M494 487v4M553 475h4M581 475h4M569 487v4M653 0v4M653 28v4M665 16h4M653 75v4M653 103v4M665 91h4M653 150v4M653 178v4M665 166h4M653 225v4M653 253v4M665 241h4M653 300v4M653 328v4M665 316h4M653 375v4M653 403v4M665 391h4"/>
+      <path class="mb-mui" d="M607 16l-1.8 5.5h3.6zM607 91l-1.8 -5.5h3.6zM607 91l-1.8 5.5h3.6zM607 166l-1.8 -5.5h3.6zM607 166l-1.8 5.5h3.6zM607 241l-1.8 -5.5h3.6zM607 241l-1.8 5.5h3.6zM607 316l-1.8 -5.5h3.6zM607 316l-1.8 5.5h3.6zM607 391l-1.8 -5.5h3.6zM631 16l-1.8 5.5h3.6zM631 391l-1.8 -5.5h3.6zM44 429l5.5 -1.8v3.6zM119 429l-5.5 -1.8v3.6zM119 429l5.5 -1.8v3.6zM194 429l-5.5 -1.8v3.6zM194 429l5.5 -1.8v3.6zM269 429l-5.5 -1.8v3.6zM269 429l5.5 -1.8v3.6zM344 429l-5.5 -1.8v3.6zM344 429l5.5 -1.8v3.6zM419 429l-5.5 -1.8v3.6zM419 429l5.5 -1.8v3.6zM494 429l-5.5 -1.8v3.6zM494 429l5.5 -1.8v3.6zM569 429l-5.5 -1.8v3.6zM44 453l5.5 -1.8v3.6zM569 453l-5.5 -1.8v3.6z"/>
+      <path class="kt-cua" d="M123.9 93.7L123.9 84.5A9.2 9.2 0 0 1 133.2 93.7M142.4 93.7L142.4 84.5A9.2 9.2 0 0 0 133.2 93.7M232.2 56L232.2 46.4A9.6 9.6 0 0 1 241.8 56M251.5 56L251.5 46.4A9.6 9.6 0 0 0 241.8 56M232.2 93.7L232.2 103.4A9.6 9.6 0 0 0 241.8 93.7M251.5 93.7L251.5 103.4A9.6 9.6 0 0 1 241.8 93.7M147.5 116.3L147.5 125.8A9.5 9.5 0 0 0 157 116.3M166.5 116.3L166.5 125.8A9.5 9.5 0 0 1 157 116.3M204.5 116.3L204.5 125.8A9.5 9.5 0 0 0 214 116.3M223.6 116.3L223.6 125.8A9.5 9.5 0 0 1 214 116.3M501.7 140.3L501.7 149.7A9.4 9.4 0 0 0 511.1 140.3M520.5 140.3L520.5 149.7A9.4 9.4 0 0 1 511.1 140.3M147.7 290.9L147.7 281.5A9.4 9.4 0 0 1 157.1 290.9M166.5 290.9L166.5 281.5A9.4 9.4 0 0 0 157.1 290.9M204.5 290.9L204.5 281.3A9.5 9.5 0 0 1 214 290.9M223.6 290.9L223.6 281.3A9.5 9.5 0 0 0 214 290.9M123.9 313L123.9 322.3A9.2 9.2 0 0 0 133.2 313M142.4 313L142.4 322.3A9.2 9.2 0 0 1 133.2 313M232.2 313L232.2 303.4A9.6 9.6 0 0 1 241.8 313M251.5 313L251.5 303.4A9.6 9.6 0 0 0 241.8 313M232.2 350.7L232.2 360.3A9.6 9.6 0 0 0 241.8 350.7M251.5 350.7L251.5 360.3A9.6 9.6 0 0 1 241.8 350.7M529.6 290.1L529.6 299.6A9.5 9.5 0 0 0 539.1 290.1M548.6 290.1L548.6 299.6A9.5 9.5 0 0 1 539.1 290.1M498.6 313L498.6 322.4A9.3 9.3 0 0 0 508 313M517.3 313L517.3 322.4A9.3 9.3 0 0 1 508 313M421.2 58.4L430.7 58.4A9.5 9.5 0 0 1 421.2 67.9M421.2 77.3L430.7 77.3A9.5 9.5 0 0 0 421.2 67.9M94.4 95.3L84.5 95.3A9.9 9.9 0 0 0 94.4 105.2M94.4 115.1L84.5 115.1A9.9 9.9 0 0 1 94.4 105.2M308.2 95.3L318.1 95.3A9.9 9.9 0 0 1 308.2 105.2M308.2 115.1L318.1 115.1A9.9 9.9 0 0 0 308.2 105.2M341.8 95.3L331.9 95.3A9.9 9.9 0 0 0 341.8 105.2M341.8 115.1L331.9 115.1A9.9 9.9 0 0 1 341.8 105.2M389.1 95.3L399 95.3A9.9 9.9 0 0 1 389.1 105.2M389.1 115.1L399 115.1A9.9 9.9 0 0 0 389.1 105.2M421.2 95.3L430.7 95.3A9.5 9.5 0 0 1 421.2 104.8M421.2 114.3L430.7 114.3A9.5 9.5 0 0 0 421.2 104.8M452.7 143.3L443.5 143.3A9.2 9.2 0 0 0 452.7 152.4M452.7 161.6L443.5 161.6A9.2 9.2 0 0 1 452.7 152.4M421.2 194.2L430.8 194.2A9.6 9.6 0 0 1 421.2 203.8M421.2 213.4L430.8 213.4A9.6 9.6 0 0 0 421.2 203.8M66.8 292.4L57.1 292.4A9.7 9.7 0 0 0 66.8 302.1M66.8 311.7L57.1 311.7A9.7 9.7 0 0 1 66.8 302.1M116.3 292.4L106.6 292.4A9.7 9.7 0 0 0 116.3 302.1M116.3 311.7L106.6 311.7A9.7 9.7 0 0 1 116.3 302.1M308.2 292.4L317.9 292.4A9.7 9.7 0 0 1 308.2 302.1M308.2 311.7L317.9 311.7A9.7 9.7 0 0 0 308.2 302.1M341.8 292.4L332.1 292.4A9.7 9.7 0 0 0 341.8 302.1M341.8 311.7L332.1 311.7A9.7 9.7 0 0 1 341.8 302.1M389.1 292.4L398.8 292.4A9.7 9.7 0 0 1 389.1 302.1M389.1 311.7L398.8 311.7A9.7 9.7 0 0 0 389.1 302.1M421.2 292.4L430.9 292.4A9.7 9.7 0 0 1 421.2 302.1M421.2 311.7L430.9 311.7A9.7 9.7 0 0 0 421.2 302.1M421.2 329.6L430.9 329.6A9.7 9.7 0 0 1 421.2 339.3M421.2 349L430.9 349A9.7 9.7 0 0 0 421.2 339.3M465.8 292.4L456.1 292.4A9.7 9.7 0 0 0 465.8 302.1M465.8 311.7L456.1 311.7A9.7 9.7 0 0 1 465.8 302.1M67 116.3L67 104.7A11.6 11.6 0 0 0 55.4 116.3M51.2 116.3L51.2 112.1A4.2 4.2 0 0 1 55.4 116.3M274.5 116.3L274.5 127.8A11.6 11.6 0 0 0 286.1 116.3M290.5 116.3L290.5 120.6A4.4 4.4 0 0 1 286.1 116.3M274.5 154.5L274.5 166.1A11.6 11.6 0 0 0 286.1 154.5M290.5 154.5L290.5 158.9A4.4 4.4 0 0 1 286.1 154.5M67 192.5L67 204A11.6 11.6 0 0 1 55.4 192.5M51.2 192.5L51.2 196.6A4.2 4.2 0 0 0 55.4 192.5M95 215.6L95 204A11.6 11.6 0 0 0 83.4 215.6M79 215.6L79 211.3A4.4 4.4 0 0 1 83.4 215.6M274.5 251.7L274.5 240.1A11.6 11.6 0 0 1 286.1 251.7M290.5 251.7L290.5 247.3A4.4 4.4 0 0 0 286.1 251.7M274.5 290.9L274.5 279.3A11.6 11.6 0 0 1 286.1 290.9M290.5 290.9L290.5 286.5A4.4 4.4 0 0 0 286.1 290.9M95 290.9L95 302.4A11.6 11.6 0 0 1 83.4 290.9M79 290.9L79 295.2A4.4 4.4 0 0 0 83.4 290.9M564.3 313L564.3 324.6A11.6 11.6 0 0 1 552.7 313M548.3 313L548.3 317.4A4.4 4.4 0 0 0 552.7 313M253.3 86L265.2 86A11.8 11.8 0 0 0 253.3 74.2M253.3 70.7L256.8 70.7A3.5 3.5 0 0 1 253.3 74.2M293.6 118.2L305.5 118.2A11.8 11.8 0 0 1 293.6 130M293.6 134.6L298.2 134.6A4.6 4.6 0 0 0 293.6 130M293.6 287.7L305.5 287.7A11.8 11.8 0 0 0 293.6 275.9M293.6 271.8L297.7 271.8A4.1 4.1 0 0 1 293.6 275.9M253.3 321.5L265.2 321.5A11.8 11.8 0 0 1 253.3 333.3M253.3 336.9L257 336.9A3.6 3.6 0 0 0 253.3 333.3M452.7 240.1L440.9 240.1A11.8 11.8 0 0 1 452.7 228.3M452.7 224.2L448.6 224.2A4.2 4.2 0 0 0 452.7 228.3M452.7 247.1L440.9 247.1A11.8 11.8 0 0 0 452.7 258.9M452.7 263.2L448.5 263.2A4.3 4.3 0 0 1 452.7 258.9M230.2 92L221 92A9.2 9.2 0 0 1 230.2 82.8M371.5 93.7L371.5 102.7A9 9 0 0 1 362.5 93.7M356.3 116.3L356.3 107.3A9 9 0 0 0 347.3 116.3M360.2 116.3L360.2 106A10.3 10.3 0 0 1 370.5 116.3M386.7 116.3L386.7 125.3A9.1 9.1 0 0 1 377.6 116.3M360.2 139.5L360.2 149.8A10.3 10.3 0 0 0 370.5 139.5M389.1 138L379.9 138A9.2 9.2 0 0 1 389.1 128.8M389.1 141.5L379.9 141.5A9.2 9.2 0 0 0 389.1 150.7M421.2 132.3L412.3 132.3A8.9 8.9 0 0 1 421.2 123.5M421.2 156.3L412.2 156.3A9 9 0 0 1 421.2 147.3M376.1 163.6L376.1 154.6A9 9 0 0 1 385.1 163.6M356.7 163.6L356.7 171.9A8.3 8.3 0 0 1 348.4 163.6M371.6 163.6L371.6 172.6A9 9 0 0 1 362.6 163.6M525.3 106.2L525.3 115.2A9 9 0 0 0 534.3 106.2M548.6 106.2L548.6 115.3A9.1 9.1 0 0 0 557.7 106.2M525.3 119L525.3 128.3A9.3 9.3 0 0 0 534.6 119M540 119L540 128.3A9.3 9.3 0 0 0 549.3 119M568 119L568 109.5A9.5 9.5 0 0 0 558.5 119M568 140.3L568 149.8A9.5 9.5 0 0 1 558.5 140.3M356.7 244.5L356.7 236.2A8.3 8.3 0 0 0 348.4 244.5M371.6 244.5L371.6 235.5A9 9 0 0 0 362.6 244.5M376.1 244.5L376.1 253.5A9 9 0 0 0 385.1 244.5M389.1 265.1L380.2 265.1A8.9 8.9 0 0 1 389.1 256.2M389.1 269.1L380.1 269.1A9 9 0 0 0 389.1 278.1M421.2 251.5L412.3 251.5A8.9 8.9 0 0 0 421.2 260.4M421.2 274.6L412.2 274.6A9 9 0 0 0 421.2 283.5M360.2 267.1L360.2 256.9A10.3 10.3 0 0 1 370.5 267.1M360.2 290.9L360.2 301.1A10.3 10.3 0 0 0 370.5 290.9M356.3 290.9L356.3 299.5A8.6 8.6 0 0 1 347.6 290.9M386.7 290.9L386.7 281.8A9.1 9.1 0 0 0 377.6 290.9M370.8 313L370.8 304.3A8.7 8.7 0 0 0 362.1 313M230.2 315L221.2 315A9.1 9.1 0 0 0 230.2 324.1M498.6 237.7L498.6 246.8A9.1 9.1 0 0 0 507.7 237.7M529 237.7L529 246.4A8.6 8.6 0 0 0 537.7 237.7M537.2 386.6L528.3 386.6A9 9 0 0 1 537.2 377.7M412.5 170L405.5 170A7 7 0 0 0 412.5 177M421.2 170L428.2 170A7 7 0 0 1 421.2 177M412.5 238.2L405.5 238.2A7 7 0 0 1 412.5 231.2M421.2 238.2L428.2 238.2A7 7 0 0 0 421.2 231.2M308.2 318.6L299.9 318.6A8.3 8.3 0 0 0 308.2 326.9M322.9 318.6L330.5 318.6A7.7 7.7 0 0 1 322.9 326.3M370.6 382.7L370.6 376.6A6.1 6.1 0 0 0 364.5 382.7M370.6 392.9L370.6 399.2A6.3 6.3 0 0 1 364.3 392.9M412.5 169.3H421.2V177.6H412.5zM412.5 230.4H421.2V238.8H412.5zM308.2 314.7H322.9V332.7H308.2zM362.5 382.7H371V392.9H362.5zM255.3 37.5V52.6M376.5 62.5V78M255.3 354.2V369.1M376.5 328.7V343.9M410.3 120.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM410.3 143.8a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM410.3 263.2a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM410.3 286.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z"/>
+      <path class="kt-tuong" d="M44 16H569M44 391H569M44 93.7H123.9M142.4 93.7H232.2M251.5 93.7H362.5M371.5 93.7H421.2M44 116.3H51.2M67 116.3H147.5M166.5 116.3H204.5M223.6 116.3H274.5M290.5 116.3H347.3M356.3 116.3H377.6M386.7 116.3H421.2M191.7 56H232.2M251.5 56H253.3M253.3 24H271.7M253.3 88.3H266.9M44 192.5H51.2M67 192.5H421.2M271.7 154.5H274.5M290.5 154.5H341.8M341.8 139.5H373.9M389.1 139.5H421.2M341.8 163.6H348.4M356.7 163.6H362.6M371.6 163.6H376.1M385.1 163.6H421.2M452.7 93.3H524M452.7 140.3H501.7M520.5 140.3H569M524.3 61.6H569M546.1 74.9H569M534.3 106.2H548.6M557.7 106.2H569M524 119H569M66.8 215.6H79M95 215.6H421.2M271.7 251.7H274.5M290.5 251.7H341.8M341.8 267.1H373.9M389.1 267.1H421.2M341.8 244.5H348.4M356.7 244.5H362.6M371.6 244.5H376.1M385.1 244.5H421.2M66.8 290.9H79M95 290.9H147.7M166.5 290.9H204.5M223.6 290.9H274.5M290.5 290.9H347.6M356.3 290.9H377.6M386.7 290.9H421.2M44 313H123.9M142.4 313H232.2M251.5 313H362.1M370.8 313H421.2M452.7 313H498.6M517.3 313H548.3M564.3 313H569M191.7 350.7H232.2M251.5 350.7H253.3M253.3 318.4H266.9M253.3 383H271.7M452.7 209.7H569M452.7 243.5H495.3M495.3 237.7H498.6M507.7 237.7H529M537.7 237.7H569M452.7 290.1H529.6M548.6 290.1H569M537.2 365.4H569M44 16V391M569 16V391M94.4 16V95.3M94.4 115.1V192.5M94.4 313V391M191.7 16V93.7M191.7 313V391M230.2 56V82.8M230.2 324.1V350.7M253.3 16V38.5M253.3 54.4V70.7M253.3 86V93.7M253.3 313V321.5M253.3 336.9V351.8M253.3 368.6V391M271.7 16V24M271.7 116.3V192.5M271.7 215.6V290.9M271.7 383V391M308.2 16V95.3M308.2 313V391M374.5 16V60.6M374.5 75.7V93.7M374.5 313V329M374.5 346V391M421.2 16V58.4M421.2 77.3V95.3M421.2 114.3V123.5M421.2 132.3V147.3M421.2 156.3V194.2M421.2 213.4V251.5M421.2 260.4V274.6M421.2 283.5V292.4M421.2 311.7V329.6M421.2 349V391M196.1 116.3V192.5M196.1 215.6V290.9M293.6 116.3V118.2M293.6 134.6V154.5M293.6 251.7V271.8M293.6 287.7V290.9M341.8 116.3V192.5M341.8 215.6V290.9M358 116.3V139.5M358 163.6V192.5M358 215.6V244.5M358 267.1V290.9M373.9 116.3V139.5M373.9 163.6V192.5M373.9 215.6V244.5M373.9 267.1V290.9M389.1 116.3V128.8M389.1 138V141.5M389.1 150.7V163.6M389.1 244.5V256.2M389.1 265.1V269.1M389.1 278.1V290.9M452.7 93.3V143.3M452.7 161.6V166.2M452.7 209.7V224.2M452.7 240.1V247.1M452.7 263.2V290.1M452.7 313V391M524 93.3V140.3M546.1 74.9V106.2M538.8 119V140.3M553.7 119V140.3M66.8 215.6V292.4M116.3 215.6V292.4M495.3 209.7V290.1M526.2 209.7V237.7M537.2 313V377.7M537.2 386.6V391"/>
+      <path class="mb-cot" d="M44 16h6v6h-6zM44 88h6v6h-6zM44 163h6v6h-6zM44 238h6v6h-6zM44 313h6v6h-6zM44 385h6v6h-6zM116 16h6v6h-6zM116 88h6v6h-6zM116 163h6v6h-6zM116 238h6v6h-6zM116 313h6v6h-6zM116 385h6v6h-6zM191 16h6v6h-6zM191 88h6v6h-6zM191 163h6v6h-6zM191 238h6v6h-6zM191 313h6v6h-6zM191 385h6v6h-6zM266 16h6v6h-6zM266 88h6v6h-6zM266 163h6v6h-6zM266 238h6v6h-6zM266 313h6v6h-6zM266 385h6v6h-6zM341 16h6v6h-6zM341 88h6v6h-6zM341 163h6v6h-6zM341 238h6v6h-6zM341 313h6v6h-6zM341 385h6v6h-6zM416 16h6v6h-6zM416 88h6v6h-6zM416 163h6v6h-6zM416 238h6v6h-6zM416 313h6v6h-6zM416 385h6v6h-6zM491 16h6v6h-6zM491 88h6v6h-6zM491 163h6v6h-6zM491 238h6v6h-6zM491 313h6v6h-6zM491 385h6v6h-6zM563 16h6v6h-6zM563 88h6v6h-6zM563 163h6v6h-6zM563 238h6v6h-6zM563 313h6v6h-6zM563 385h6v6h-6z"/>
+      <g class="mb-bong"><circle cx="44" cy="475" r="12"/><circle cx="119" cy="475" r="12"/><circle cx="194" cy="475" r="12"/><circle cx="269" cy="475" r="12"/><circle cx="344" cy="475" r="12"/><circle cx="419" cy="475" r="12"/><circle cx="494" cy="475" r="12"/><circle cx="569" cy="475" r="12"/><circle cx="653" cy="16" r="12"/><circle cx="653" cy="91" r="12"/><circle cx="653" cy="166" r="12"/><circle cx="653" cy="241" r="12"/><circle cx="653" cy="316" r="12"/><circle cx="653" cy="391" r="12"/></g>
+      <text transform="translate(597 53.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(597 128.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(597 203.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(597 278.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(597 353.5) rotate(-90)" dy=".35em">3L1</text><text transform="translate(621 203.5) rotate(-90)" dy=".35em">15L1</text><text class="mb-l" transform="translate(81.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(156.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(231.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(306.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(381.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(456.5 419)" dy=".35em">L2</text><text class="mb-l" transform="translate(531.5 419)" dy=".35em">L2</text><text transform="translate(306.5 443)" dy=".35em">7L2</text>
+      <text class="mb-t" transform="translate(44 475)" dy=".35em">1</text><text class="mb-t" transform="translate(119 475)" dy=".35em">2</text><text class="mb-t" transform="translate(194 475)" dy=".35em">3</text><text class="mb-t" transform="translate(269 475)" dy=".35em">4</text><text class="mb-t" transform="translate(344 475)" dy=".35em">5</text><text class="mb-t" transform="translate(419 475)" dy=".35em">6</text><text class="mb-t" transform="translate(494 475)" dy=".35em">7</text><text class="mb-t" transform="translate(569 475)" dy=".35em">8</text><text class="mb-t" transform="translate(653 16)" dy=".35em">F</text><text class="mb-t" transform="translate(653 91)" dy=".35em">E</text><text class="mb-t" transform="translate(653 166)" dy=".35em">D</text><text class="mb-t" transform="translate(653 241)" dy=".35em">C</text><text class="mb-t" transform="translate(653 316)" dy=".35em">B</text><text class="mb-t" transform="translate(653 391)" dy=".35em">A</text>
+      <text class="kt-t" style="font-size:7.6px"><tspan x="69.2" y="39.3">KỸ THUẬT</tspan><tspan x="69.2" y="49.5">MÁY</tspan><tspan x="69.2" y="59.6">ĐÔNG KHÔ</tspan></text><text class="kt-t" style="font-size:8.6px"><tspan x="155.2" y="39.4">ĐÔNG KHÔ</tspan><tspan x="155.2" y="50.9">&amp; ĐÓNG GÓI</tspan><tspan x="155.2" y="62.4">CẤP 1</tspan></text><text class="kt-t" style="font-size:7.6px"><tspan x="217.1" y="30.7">DỤNG CỤ</tspan><tspan x="217.1" y="40.9">SAU HẤP</tspan></text><text class="kt-t" style="font-size:7px"><tspan x="211.7" y="68.1">DỤNG CỤ</tspan><tspan x="211.7" y="77.4">SẠCH</tspan></text><text class="kt-t" style="font-size:7.4px"><tspan x="288.8" y="52.1">HẤP TIỆT</tspan><tspan x="288.8" y="62">TRÙNG</tspan></text><text class="kt-t" style="font-size:7.6px"><tspan x="341.4" y="48.7">CHUẨN BỊ</tspan><tspan x="341.4" y="58.9">MÔI TRƯỜNG</tspan></text><text class="kt-t" style="font-size:7.6px"><tspan x="397.9" y="44.4">KHO</tspan><tspan x="397.9" y="54.5">BAO BÌ</tspan></text><text class="kt-t" style="font-size:9.2px"><tspan x="163.5" y="108.3">PHÂN XƯỞNG INTERFERON</tspan></text><text class="kt-t" style="font-size:6.6px"><tspan x="438.4" y="107.5">EXIT</tspan></text><text class="kt-t" style="font-size:7.2px"><tspan x="69.2" y="138.1">KHO LẠNH</tspan><tspan x="69.2" y="147.7">SỐ 01</tspan><tspan x="69.2" y="157.4">2–8 °C</tspan></text><text class="kt-t" style="font-size:8.6px"><tspan x="145.4" y="145.7">LÊN MEN</tspan><tspan x="145.4" y="157.3">&amp; LY TÂM</tspan></text><text class="kt-t" style="font-size:8px"><tspan x="233.4" y="145.9">LÊN MEN CẤP 1</tspan><tspan x="233.4" y="156.6">(LỚN)</tspan></text><text class="kt-t" style="font-size:8px"><tspan x="320" y="139.8">KHO</tspan></text><text class="kt-t" style="font-size:7px"><tspan x="306.8" y="176.6">LÊN MEN CẤP 1</tspan><tspan x="306.8" y="186">(NHỎ)</tspan></text><text class="kt-t" style="font-size:6px"><tspan x="390.6" y="178">GIẶT SẤY</tspan><tspan x="390.6" y="186.1">QUẦN ÁO</tspan></text><text class="kt-t" style="font-size:8.6px"><tspan x="488.3" y="114">PHÒNG HỌP</tspan><tspan x="488.3" y="125.6">&amp; LÀM VIỆC</tspan></text><text class="kt-t" style="font-size:7.6px"><tspan x="546.7" y="37.8">GIẶT</tspan><tspan x="546.7" y="48">QUẦN ÁO</tspan></text><text class="kt-t" style="font-size:6.6px"><tspan x="438.4" y="206.2">EXIT</tspan></text><text class="kt-t" style="font-size:7.2px"><tspan x="91.5" y="255">KHO LẠNH</tspan><tspan x="91.5" y="264.7">SỐ 02</tspan><tspan x="91.5" y="274.3">2–8 °C</tspan></text><text class="kt-t" style="font-size:8.6px"><tspan x="156.3" y="258.3">LÊN MEN</tspan><tspan x="156.3" y="269.9">&amp; LY TÂM</tspan></text><text class="kt-t" style="font-size:8px"><tspan x="233.4" y="258.5">LÊN MEN CẤP 1</tspan><tspan x="233.4" y="269.2">(LỚN)</tspan></text><text class="kt-t" style="font-size:7px"><tspan x="306.8" y="226">LÊN MEN CẤP 1</tspan><tspan x="306.8" y="235.4">(NHỎ)</tspan></text><text class="kt-t" style="font-size:8px"><tspan x="320" y="272.1">KHO</tspan></text><text class="kt-t" style="font-size:6px"><tspan x="390.6" y="226.3">GIẶT SẤY</tspan><tspan x="390.6" y="234.4">QUẦN ÁO</tspan></text><text class="kt-t" style="font-size:9.2px"><tspan x="173.9" y="305.3">PHÂN XƯỞNG VACCINE</tspan></text><text class="kt-t" style="font-size:5.4px"><tspan x="52.8" y="304.1">EXIT</tspan></text><text class="kt-t" style="font-size:6.6px"><tspan x="438.4" y="304.5">EXIT</tspan></text><text class="kt-t" style="font-size:6.6px"><tspan x="474.9" y="304.5">EXIT</tspan></text><text class="kt-t" style="font-size:6px"><tspan x="474.1" y="224.7">VĂN PHÒNG</tspan><tspan x="474.1" y="232.7">IPC</tspan></text><text class="kt-t" style="font-size:7px"><tspan x="510.8" y="221.7">PHÒNG</tspan><tspan x="510.8" y="231">RỬA</tspan></text><text class="kt-t" style="font-size:7px"><tspan x="547.6" y="221.7">DỤNG CỤ</tspan><tspan x="547.6" y="231">SẠCH</tspan></text><text class="kt-t" style="font-size:6px"><tspan x="474.1" y="265.7">VĂN PHÒNG</tspan><tspan x="474.1" y="273.7">SẢN XUẤT</tspan></text><text class="kt-t" style="font-size:7.4px"><tspan x="532.4" y="259.2">CHUẨN BỊ</tspan><tspan x="532.4" y="269.1">MÔI TRƯỜNG</tspan><tspan x="532.4" y="279.1">LÊN MEN CẤP 1</tspan></text><text class="kt-t" style="font-size:7.6px"><tspan x="69.2" y="346.5">KỸ THUẬT</tspan><tspan x="69.2" y="356.7">MÁY</tspan><tspan x="69.2" y="366.9">ĐÔNG KHÔ</tspan></text><text class="kt-t" style="font-size:8.6px"><tspan x="155.2" y="346.6">ĐÔNG KHÔ</tspan><tspan x="155.2" y="358.1">&amp; ĐÓNG GÓI</tspan><tspan x="155.2" y="369.7">CẤP 1</tspan></text><text class="kt-t" style="font-size:7px"><tspan x="211.7" y="334.3">DỤNG CỤ</tspan><tspan x="211.7" y="343.7">SẠCH</tspan></text><text class="kt-t" style="font-size:7.6px"><tspan x="217.1" y="371.8">DỤNG CỤ</tspan><tspan x="217.1" y="382">SAU HẤP</tspan></text><text class="kt-t" style="font-size:7.4px"><tspan x="288.8" y="350.6">HẤP TIỆT</tspan><tspan x="288.8" y="360.5">TRÙNG</tspan></text><text class="kt-t" style="font-size:7.6px"><tspan x="341.4" y="354.9">CHUẨN BỊ</tspan><tspan x="341.4" y="365">MÔI TRƯỜNG</tspan></text><text class="kt-t" style="font-size:7.6px"><tspan x="397.9" y="361.4">KHO</tspan><tspan x="397.9" y="371.6">BAO BÌ</tspan></text><text class="kt-t" style="font-size:8px"><tspan x="553.1" y="348.1">KHO</tspan></text><text class="kt-t" style="font-size:6.6px"><tspan x="553.1" y="375.9">PHÒNG</tspan><tspan x="553.1" y="384.8">RÁC</tspan></text><text class="kt-t" style="font-size:7px"><tspan x="241.7" y="77.1">ĐỆM</tspan></text><text class="kt-t" style="font-size:7px"><tspan x="241.7" y="334.6">ĐỆM</tspan></text><text class="kt-t" style="font-size:6px"><tspan x="351.4" y="153.8">ĐỆM</tspan></text><text class="kt-t" style="font-size:6px"><tspan x="351.4" y="258">ĐỆM</tspan></text><text class="kt-t" style="font-size:6px"><tspan x="380.7" y="107.2">ĐỆM</tspan></text><text class="kt-t" style="font-size:6px"><tspan x="380.7" y="304.2">ĐỆM</tspan></text>
+    </svg>
+
+    <h2>THÔNG TIN CƠ BẢN VỀ YÊU CẦU THỰC HIỆN VÀ NỘP BÀI:</h2>
+    <ul class="yeu-cau">
+      <li>Thiết kế kết cấu sàn thép;</li>
+      <li>Thiết kế kết cấu dầm phụ;</li>
+      <li>Thiết kế kết cấu dầm chính;</li>
+      <li>Thiết kế liên kết giữa dầm phụ với dầm chính <span class="lien">(liên kết khớp),</span> giữa dầm chính với cột <span class="lien">(liên kết cứng);</span></li>
+      <li>Thời gian thực hiện Case Study 1: <strong>từ <span class="lien">buổi 4</span> đến <span class="lien">buổi 12</span></strong>.</li>
+      <li>Trình bày bằng viết tay trên khổ giấy A4, nộp cuốn báo cáo có đầy đủ bìa và mục lục. Nộp đồng thời bản scan .pdf lên hệ thống <a href="https://courses.ut.edu.vn" target="_blank" rel="noopener">courses.ut.edu.vn</a> (đúng thời hạn quy định) và bản giấy cho GV (tại lớp học) - có ký tên xác nhận.</li>
+    </ul>
+    </section>
+  </article>
+
 </main>
-</div>
+
 <script>
-(function(){
-var L2s=[8,8.5,9,9.5,10,10.5,11,11.5,12],L1s=[1,1.5,1.8,2,2.4,2.5,3,3.2,3.5,4],ST=['S235','S275','S355'];
-var c=[];L2s.forEach(function(b){L1s.forEach(function(a){c.push([a,b])})});
-var s=20260;function r(){s=(s*1664525+1013904223)%4294967296;return s/4294967296}
-for(var i=c.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),t=c[i];c[i]=c[j];c[j]=t}
-var D=c.map(function(x,i){return{n:i+1,l1:x[0],l2:x[1],q:750,st:ST[i%3]}});
-function f(x){return String(+x.toFixed(2))}
-var $=function(i){return document.getElementById(i)};
-function plan(d){
-var x0=40,x1=500,y0=24,sy=48,g='',i,k;
-var dx=(x1-x0)/7;
-for(k=0;k<5;k++){for(i=1;i<3;i++){var y=y0+k*sy+i*sy/3;g+='<line class="d" x1="'+x0+'" x2="'+x1+'" y1="'+y+'" y2="'+y+'"/>'}}
-for(i=0;i<8;i++){var x=x0+i*dx;g+='<line class="m" x1="'+x+'" x2="'+x+'" y1="'+y0+'" y2="'+(y0+5*sy)+'"/>'}
-for(k=0;k<6;k++){var y2=y0+k*sy;g+='<line class="n" x1="'+(x0-8)+'" x2="'+(x1+8)+'" y1="'+y2+'" y2="'+y2+'" stroke-dasharray="14 3 2 3"/>';
-g+='<circle class="n" cx="524" cy="'+y2+'" r="10"/><text class="tb" x="524" y="'+(y2+4)+'" text-anchor="middle">'+'FEDCBA'[k]+'</text>'}
-g+='<line class="n" x1="'+x0+'" x2="'+x1+'" y1="282" y2="282"/>';
-for(i=0;i<7;i++){g+='<text class="t" x="'+(x0+(i+.5)*dx)+'" y="278" text-anchor="middle">L2</text>'}
-for(i=0;i<8;i++){var xx=x0+i*dx;g+='<line class="n" x1="'+xx+'" x2="'+xx+'" y1="276" y2="288"/><circle class="n" cx="'+xx+'" cy="306" r="10"/><text class="tb" x="'+xx+'" y="310" text-anchor="middle">'+(i+1)+'</text>'}
-g+='<text class="t" x="14" y="'+(y0+sy/6+3)+'">L1</text>';
-g+='<text class="t" x="554" y="'+(y0+2.5*sy)+'" transform="rotate(90 554 '+(y0+2.5*sy)+')" text-anchor="middle">15L1 = '+f(15*d.l1)+' m</text>';
-g+='<text class="tb" x="270" y="344" text-anchor="middle">MẶT BẰNG KẾT CẤU DẦM SÀN · 7L2 = '+f(7*d.l2)+' m</text>';
-$('svg').innerHTML=g}
-var cur=0;
-function go(n,noh){n=Math.max(1,Math.min(90,parseInt(n,10)||1));var d=D[n-1];cur=n;
-$('num').value=n;$('rg').value=n;$('sn').textContent=n;$('sv').textContent='Sinh viên STT '+n;
-$('l1').innerHTML=f(d.l1)+' <i>m</i>';$('l2').innerHTML=f(d.l2)+' <i>m</i>';
-$('q').innerHTML=d.q+' <i>daN/m²</i>';$('st').textContent=d.st;
-$('der').innerHTML='<span>Kích thước mặt bằng: <b>'+f(7*d.l2)+' × '+f(15*d.l1)+' m</b></span><span>Diện tích sàn: <b>'+f(7*d.l2*15*d.l1)+' m²</b></span><span>Lưới trục: <b>1–8 và A–F</b></span>';
-plan(d);
-var rows=document.querySelectorAll('#tb tr');for(var i=0;i<rows.length;i++)rows[i].className=(i+1===n)?'on':'';
-if(!noh){try{history.replaceState(null,'','#sv-'+n)}catch(e){}}}
-$('tb').innerHTML=D.map(function(d){return'<tr data-n="'+d.n+'"><td>'+d.n+'</td><td>'+f(d.l1)+'</td><td>'+f(d.l2)+'</td><td>'+d.q+'</td><td>'+d.st+'</td></tr>'}).join('');
-$('tb').addEventListener('click',function(e){var t=e.target.closest('tr');if(t){go(t.getAttribute('data-n'));window.scrollTo(0,0)}});
-$('num').addEventListener('input',function(){if(this.value!=='')go(this.value)});
-$('num').addEventListener('change',function(){go(this.value)});
-$('rg').addEventListener('input',function(){go(this.value)});
-$('pv').onclick=function(){go(cur-1)};$('nx').onclick=function(){go(cur+1)};
-function fromHash(){var m=/^#sv-(\d+)$/.exec(location.hash);go(m?m[1]:1,!m)}
-window.addEventListener('hashchange',fromHash);fromHash();
+(() => {
+  const $ = id => document.getElementById(id);
+
+  /* ---------- 1. Đọc bảng đề ở đầu file ---------- */
+  const laSo = s => /^\d+([.,]\d+)?$/.test(s);
+  const bang = new Map(), canSua = [];
+
+  for (const dong of $('bang-de').textContent.split(/\r?\n/)) {
+    const s = dong.trim();
+    if (!/^\d/.test(s)) continue;                       // dòng trống, dòng tiêu đề, ghi chú
+    let o = s.split(/[\t;|]/).map(x => x.trim());       // dán từ Excel thì các cột cách nhau bằng tab
+    if (o.length < 5) {                                 // cột cách nhau bằng dấu cách
+      const t = s.split(/\s+/);
+      o = [...t.slice(0, 5), t.slice(5).join(' ')];
+    }
+    const [stt, l1 = '', l2 = '', tai = '', mac = '', ten = ''] = o;
+    if (!/^\d+$/.test(stt)) { canSua.push(`dòng “${s.slice(0, 24)}” thiếu STT`); continue; }
+    const n = Number(stt);
+    if (bang.has(n)) { canSua.push(`STT ${n} bị lặp`); continue; }
+    const hong = [[laSo(l1), 'L1'], [laSo(l2), 'L2'], [laSo(tai), 'hoạt tải'], [mac !== '', 'mác thép'], [ten !== '', 'họ tên']]
+      .filter(([dung]) => !dung).map(([, cot]) => cot);
+    if (hong.length) canSua.push(`STT ${n} thiếu hoặc sai ${hong.join(', ')}`);
+    bang.set(n, { stt: n, l1, l2, tai, mac, ten });
+  }
+  const de = [...bang.values()].sort((a, b) => a.stt - b.stt);
+
+  if (!de.length) canSua.push('chưa có dòng số liệu nào');
+  if (canSua.length) {
+    const them = canSua.length > 5 ? `; và ${canSua.length - 5} chỗ khác` : '';
+    $('bao-bang').textContent = `Bảng đề cần sửa: ${canSua.slice(0, 5).join('; ')}${them}.`;
+    $('bao-bang').hidden = false;
+  }
+
+  /* ---------- 2. Phiếu đề bài ---------- */
+  const tenPhieu = document.querySelector('.phieu h1').textContent.trim();
+  let dang = null;           // sinh viên đang hiện trên phiếu; null thì phiếu để trống
+
+  function dienPhieu(d) {
+    dang = d;
+    $('stt').textContent = d ? d.stt : '–';
+    $('ten').textContent = d ? d.ten : 'Nhập họ tên để xem đề';
+    $('ten').classList.toggle('cho', !d);
+    for (const k of ['l1', 'l2', 'tai', 'mac']) $(k).textContent = (d && d[k]) || '–';
+    $('in').disabled = !d;
+    document.title = tenPhieu + (d ? ` - Mã đề ${d.stt}` : '');
+  }
+
+  /* ---------- 3. Tra theo họ tên ---------- */
+  const khungTen = $('tim-ten'), oTen = $('o-ten'), goiY = $('goi-y');
+  const boDau = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  const tachTu = s => s.normalize('NFC').toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  for (const d of de) { d.tu = tachTu(d.ten); d.tuKd = d.tu.map(boDau); }   // tuKd: các từ đã bỏ dấu
+  let kq = [], chi = -1;     // các tên đang khớp và dòng đang được chỉ tới
+
+  // Mỗi từ gõ vào phải là phần đầu của một từ trong họ tên, theo đúng thứ tự: "nguyen huy" khớp "Nguyễn Hoàng Huy"
+  function khop(go, tu) {
+    let j = 0;
+    for (const g of go) {
+      while (j < tu.length && !tu[j].startsWith(g)) j++;
+      if (j++ >= tu.length) return false;
+    }
+    return true;
+  }
+  function timTen(chu) {
+    const go = tachTu(chu), goKd = go.map(boDau), tenGo = goKd[goKd.length - 1];
+    if (!go.length) return [];
+    return de.filter(d => khop(goKd, d.tuKd)).map(d => {
+      const ten = d.tuKd[d.tuKd.length - 1];
+      const du = goKd.join(' ') === d.tuKd.join(' ');       // gõ đủ họ tên
+      const dungDau = go.join(' ') === d.tu.join(' ');      // đủ họ tên và đúng cả dấu
+      // Xếp trước: đủ họ tên, rồi khớp tên gọi, rồi khớp dấu, còn lại theo STT
+      const hang = (du ? 0 : 1e6) + (ten === tenGo ? 0 : ten.startsWith(tenGo) ? 1e5 : 2e5) + (khop(go, d.tu) ? 0 : 1e4) + d.stt;
+      return { d, du, dungDau, hang };
+    }).sort((a, b) => a.hang - b.hang);
+  }
+  // Chỉ hiện đề khi đã rõ là đúng một người, tránh chép nhầm đề của người khác
+  function chotTen() {
+    for (const nhom of [kq, kq.filter(x => x.du), kq.filter(x => x.dungDau)]) if (nhom.length === 1) return nhom[0];
+    return null;
+  }
+
+  function nhacTen(cau, sai) {
+    $('nhac-ten').textContent = cau;
+    oTen.setAttribute('aria-invalid', String(!!sai));
+  }
+  function moGoiY(mo) {
+    goiY.hidden = !(mo && kq.length);
+    oTen.setAttribute('aria-expanded', String(!goiY.hidden));
+    if (goiY.hidden) oTen.removeAttribute('aria-activedescendant');
+  }
+  function chiDong(k) {
+    chi = k;
+    [...goiY.children].forEach((li, i) => li.setAttribute('aria-selected', String(i === k)));
+    if (k < 0) { oTen.removeAttribute('aria-activedescendant'); return; }
+    oTen.setAttribute('aria-activedescendant', 'gy' + k);
+    goiY.children[k].scrollIntoView({ block: 'nearest' });
+  }
+  // Tên đã ra đề thì bôi đen, gõ tên khác sẽ thay luôn (đợi trình duyệt đặt xong con trỏ rồi mới bôi)
+  function boiDen() {
+    setTimeout(() => { if (dang && oTen.value === dang.ten && document.activeElement === oTen) oTen.select(); });
+  }
+  function chonTen(d) {
+    dienPhieu(d);
+    oTen.value = d.ten;
+    nhacTen('');
+    moGoiY(false);
+    if (matchMedia('(max-width:999px)').matches) {          // màn hình hẹp: đóng bàn phím rồi cuộn tới phiếu
+      oTen.blur();
+      const em = matchMedia('(prefers-reduced-motion:reduce)').matches;
+      document.querySelector('.phieu').scrollIntoView({ block: 'start', behavior: em ? 'auto' : 'smooth' });
+    } else boiDen();
+  }
+
+  oTen.addEventListener('input', () => {
+    kq = timTen(oTen.value);
+    goiY.replaceChildren(...kq.map((x, k) => {
+      const li = document.createElement('li'), so = document.createElement('span');
+      li.id = 'gy' + k;
+      li.setAttribute('role', 'option');
+      so.textContent = 'Mã đề ' + x.d.stt;
+      li.append(x.d.ten, so);
+      return li;
+    }));
+    goiY.scrollTop = 0;
+    moGoiY(true);
+    const x = chotTen();
+    chiDong(x ? kq.indexOf(x) : -1);
+    dienPhieu(x ? x.d : null);
+    if (!oTen.value.trim()) nhacTen('');
+    else if (!kq.length) nhacTen('Không có tên này trong danh sách lớp.', true);
+    else nhacTen(kq.length === 1 ? '1 tên khớp:' : `${kq.length} tên khớp, chọn đúng tên của mình:`);
+  });
+  oTen.addEventListener('keydown', e => {
+    if (e.isComposing) return;
+    const n = kq.length;
+    if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && n) {
+      e.preventDefault();
+      moGoiY(true);
+      chiDong(e.key === 'ArrowDown' ? (chi + 1) % n : (chi < 1 ? n : chi) - 1);
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      if (chi >= 0 && kq[chi]) chonTen(kq[chi].d); else moGoiY(true);
+    } else if (e.key === 'Escape') moGoiY(false);
+  });
+  oTen.addEventListener('focus', () => {
+    if (dang) boiDen(); else moGoiY(true);
+    if (matchMedia('(pointer:coarse)').matches) setTimeout(() => {
+      if (document.activeElement === oTen) khungTen.scrollIntoView({ block: 'start', behavior: 'smooth' });   // chừa chỗ cho danh sách gợi ý
+    }, 300);
+  });
+  oTen.addEventListener('click', () => { if (dang) boiDen(); else moGoiY(true); });
+  oTen.addEventListener('blur', () => {
+    if (!dang) return;                                      // chưa chọn xong thì giữ danh sách để bấm
+    oTen.value = dang.ten;
+    nhacTen('');
+    moGoiY(false);
+  });
+  goiY.addEventListener('mousedown', e => e.preventDefault());   // bấm vào danh sách không làm mất con trỏ
+  goiY.addEventListener('click', e => {
+    const k = [...goiY.children].indexOf(e.target.closest('li'));
+    if (k >= 0) chonTen(kq[k].d);
+  });
+  document.addEventListener('pointerdown', e => { if (!khungTen.contains(e.target)) moGoiY(false); });
+  khungTen.addEventListener('focusout', e => { if (e.relatedTarget && !khungTen.contains(e.relatedTarget)) moGoiY(false); });
+
+  dienPhieu(null);
+  oTen.disabled = !de.length;
+  if (matchMedia('(pointer:fine)').matches) oTen.focus({ preventScroll: true });
+
+  /* ---------- 4. In phiếu ---------- */
+  let daMoIn = false;
+  addEventListener('beforeprint', () => { daMoIn = true; });
+  $('in').addEventListener('click', () => {
+    daMoIn = false;
+    $('meo-in').hidden = true;
+    try { window.print(); } catch (e) {}
+    // Trình duyệt trong Zalo, Facebook thường không in được: nhắc mở bằng trình duyệt khác
+    setTimeout(() => { $('meo-in').hidden = daMoIn; }, 1200);
+  });
 })();
 </script>
 </body>
